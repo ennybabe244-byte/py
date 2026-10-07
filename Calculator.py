@@ -27,3 +27,15 @@ print(f"Result: {result}")
 
 
 
+# # balance = 10000
+# # withdrawal = 3000
+# # balance = balance - withdrawal
+# # print(balance)
+
+# LOAD_NAME = "balance"
+# LOAD_NAME = "withdrawal"
+# BINARY_OP = "subtract"
+# STORE_NAME = "balance"
+# LOAD_NAME = print
+# LOAD_NAME = "balance"
+# CALL = 1

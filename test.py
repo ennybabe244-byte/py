@@ -16,23 +16,35 @@
 
 # while i < 2 :
 #     i += 1
-#     print(steps[i])
+# #     print(steps[i])
 
-def get_words(paragraph):
-    paragraph = paragraph.lower()
-    paragraph = paragraph.replace(",", "")
-    paragraph = paragraph.replace(".", "")
-    paragraph = paragraph.replace("!", "")
+# def get_words(paragraph):
+#     paragraph = paragraph.replace(",", "")
+#     paragraph = paragraph.replace(".", "")
+#     paragraph = paragraph.replace("!", "")
 
-    words = paragraph.split()
+#     words = paragraph.split()
 
-    counts = {}
+#     counts = {}
 
-    for word in words:
-        counts[word] = counts.get(word, 0) + 1
+#     for word in words:
+#         counts[word] = counts.get(word, 0) + 1
 
-    sorted_words = sorted(counts, key=counts.get, reverse= True)
-    return sorted_words[:3]
-    print ("paragraph")
-get_words()
+#     sorted_words = sorted(counts, key=counts.get, reverse= True)
+#     return sorted_words[:3]
+    
+# print (get_words("hello hello world world"))
 
+
+
+def count_up(n):
+    if n < 1:
+        return []
+    
+    numbers = []
+    for i in range(1, n+1):
+        numbers.append(i)
+    return numbers
+print(count_up(5))
+  
+    
